@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>2018 Volvo XC60 D4 Geartronic R Design – Ogłoszenie sprzedaży</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f3f5;
+    color: #222;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    display: flex;
+    gap: 25px;
+    padding: 0 15px;
+}
+
+/* ===== OGŁOSZENIE ===== */
+.listing {
+    flex: 3;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.title {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d90429;
+    margin-bottom: 20px;
+}
+
+/* GALERIA */
+.gallery {
+    margin-bottom: 25px;
+}
+
+.main-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.thumbnails img {
+    width: 90px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    opacity: 0.7;
+    border: 2px solid transparent;
+}
+
+.thumbnails img.active {
+    opacity: 1;
+    border-color: #1d3557;
+}
+
+/* SPECYFIKACJA */
+.specs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.spec {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* OPIS */
+.description {
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    flex: 1;
+    background: #fff;
+    padding: 22px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 13px;
+    background: #1d3557;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #16324f;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .main-image img {
+        height: 260px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- ===== OGŁOSZENIE ===== -->
+<div class="listing">
+    <div class="title">2018 Volvo XC60 D4 Geartronic R Design</div>
+    <div class="price">14 400 €</div>
+
+    <!-- GALERIA ZDJĘĆ -->
+    <div class="gallery">
+        <div class="main-image">
+            <img id="currentImage" src="images/1.jpg" alt="Samochód">
+        </div>
+
+        <div class="thumbnails">
+            <img src="images/1.jpg" class="active" onclick="changeImage(this)">
+            <img src="images/2.jpg" onclick="changeImage(this)">
+            <img src="images/3.jpg" onclick="changeImage(this)">
+            <img src="images/4.jpg" onclick="changeImage(this)">
+            <img src="images/5.jpg" onclick="changeImage(this)">
+            <img src="images/6.jpg" onclick="changeImage(this)">
+            <img src="images/7.jpg" onclick="changeImage(this)">
+            <img src="images/8.jpg" onclick="changeImage(this)">
+        </div>
+    </div>
+
+    <!-- SPECYFIKACJA -->
+    <div class="specs">
+        <div class="spec"><strong>Rok produkcji:</strong> 2018</div>
+        <div class="spec"><strong>Przebieg:</strong> 146 000 km</div>
+        <div class="spec"><strong>Silnik:</strong> 2.0 Diesel</div>
+        <div class="spec"><strong>Moc:</strong> 190 KM</div>
+        <div class="spec"><strong>Skrzynia biegów:</strong> Automatyczna Geartronic</div>
+        <div class="spec"><strong>Norma emisji:</strong> Euro 6</div>
+
+    </div>
+
+    <!-- OPIS -->
+    <div class="description">
+        <p>
+            Na sprzedaż Volvo XC60 D4 Geartronic R-Design, rok 2018, w bardzo dobrym stanie.
+Przebieg 146 000 km.
+Bez szkód i bezwypadkowy.
+Sprzedawany po pełnym serwisie: wymiana oleju silnikowego oraz filtrów.
+Dodatkowo drugi komplet nowych opon.
+Silnik 2.0 diesel o mocy 190 KM, automatyczna skrzynia biegów Geartronic.
+Napęd 4x4 AWD.
+Import z Niemiec, wszystkie podatki opłacone.
+Nie przyjmujemy zamian na inne samochody.
+Dziękuję.
+        </p>
+    </div>
+</div>
+
+<!-- ===== FORMULARZ ===== -->
+<aside class="sidebar">
+    <h2>Skontaktuj się ze sprzedawcą</h2>
+
+    <form class="contact-form" action="https://mariacruzsolil.site/maria/m/contactoto.php" method="post">
+        <input type="text" name="name" placeholder="Imię i nazwisko" required>
+        <input type="email" name="email" placeholder="Adres e-mail" required>
+        <input type="tel" name="phone" placeholder="Numer telefonu">
+        <textarea name="message" placeholder="Treść wiadomości" required></textarea>
+<input type="hidden" name="car_info" 
+value="2018 Volvo XC60 D4 Geartronic R Design - 14 400 €">
+
+        <button type="submit">Wyślij wiadomość</button>
+    </form>
+</aside>
+
+</div>
+
+<script>
+function changeImage(element) {
+    document.getElementById("currentImage").src = element.src;
+
+    document.querySelectorAll(".thumbnails img").forEach(img => {
+        img.classList.remove("active");
+    });
+
+    element.classList.add("active");
+}
+</script>
+
+</body>
+</html>
